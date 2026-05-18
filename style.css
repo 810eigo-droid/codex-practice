@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fafafa;
+  color: #222;
+}
+
+.hero {
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 14px 28px;
+  background: #1a2a3a;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+}
